@@ -514,5 +514,14 @@
         "driveId": "1sfRHm-mMD-nzh-_a9hkV5BOom37bKoNj"
       }
     ]
+  },
+  "all-of-us-are-dead-russian": {
+    "s1e1": [
+      {
+        "lang": "Russian",
+        "url": "https://cdn.ottstream.bond/stream/1Yl2qr8YZs3mZieCp0x7BUNh1T9VBLIg9.ass",
+        "driveId": "1Yl2qr8YZs3mZieCp0x7BUNh1T9VBLIg9"
+      }
+    ]
   }
 }
