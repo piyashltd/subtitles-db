@@ -2738,5 +2738,14 @@
         "driveId": "1bzY7P1GEsyKwjwezIedeOX2IzATK_WyD"
       }
     ]
+  },
+  "trigger": {
+    "s1e1": [
+      {
+        "lang": "English",
+        "url": "https://cdn.ottstream.bond/stream/1Px1ORhg2yDLjyRTOfVQlQH8TWaBT2qEN.ass",
+        "driveId": "1Px1ORhg2yDLjyRTOfVQlQH8TWaBT2qEN"
+      }
+    ]
   }
 }
