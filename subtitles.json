@@ -1908,5 +1908,14 @@
         "driveId": "1M-1e4coB6PRq5lmeH6ACcaagntiZQW-L"
       }
     ]
+  },
+  "signal": {
+    "s1e1": [
+      {
+        "lang": "English",
+        "url": "https://cdn.ottstream.bond/stream/1If9piQJcTC4cc9Ua_TXPSmTKjd7PbJJ0.ass",
+        "driveId": "1If9piQJcTC4cc9Ua_TXPSmTKjd7PbJJ0"
+      }
+    ]
   }
 }
